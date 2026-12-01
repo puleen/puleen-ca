@@ -1,0 +1,47 @@
+title: Puleen Patel
+description: Notes on business, technology, financial services, and whatever else I'm tinkering with.
+url: "https://www.puleen.ca"
+baseurl: ""
+lang: en-CA
+timezone: America/Toronto
+
+author:
+  name: Puleen Patel
+  url: "https://puleen.com"
+
+# Links shown in the header and footer
+links:
+  home: "https://puleen.com"
+  linkedin: "https://www.linkedin.com/in/puleen"
+  bluesky: "https://bsky.app/profile/puleen.bsky.social"
+
+# Post URLs look like https://www.puleen.ca/my-post-title/
+permalink: /:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter_opts:
+    disable: true
+
+# All three plugins are supported by GitHub Pages out of the box
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+feed:
+  path: feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - _drafts/README.md

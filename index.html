@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<h1>Hi, I'm Puleen 👋</h1>
+<h3 class="tagline">I write about business, technology, and the things I tinker with.</h3>
+
+<p>
+  By day I work on business and technology strategy with
+  <strong>Financial Services &amp; Insurance</strong> clients. This is where I write things down.
+  More about me at <a href="{{ site.links.home }}">puleen.com</a>.
+</p>
+
+<h3>Recent posts</h3>
+{% include post-list.html posts=site.posts limit=5 %}
+
+{% if site.posts.size > 5 %}
+<p><a href="{{ '/blog/' | relative_url }}">All posts →</a></p>
+{% endif %}

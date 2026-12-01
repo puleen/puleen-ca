@@ -1,0 +1,11 @@
+<ul class="blog-posts">
+  {%- assign max = include.limit | default: 10000 %}
+  {%- for post in include.posts limit: max %}
+  <li>
+    <span><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b, %Y" }}</time></span>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {%- else %}
+  <li>No posts yet.</li>
+  {%- endfor %}
+</ul>
